@@ -1,0 +1,15 @@
+{
+  "name": "postgres-credit-ledger",
+  "version": "1.0.0",
+  "description": "Credit wallet with an append-only ledger, atomic server-priced spend and RLS in PostgreSQL, tested with PGlite",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
